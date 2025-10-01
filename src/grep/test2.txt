@@ -1,0 +1,8 @@
+Different file with pattern.
+Another line without the keyword.
+
+        Some    kind 
+                        of text
+                      Some more    
+
+                      TexT
